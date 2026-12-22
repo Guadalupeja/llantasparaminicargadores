@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="es-MX" class="scroll-smooth">
 <head>
+    @include('partials.rgx-minicargadores-hubspot-lead')
     @php
         $seoTitle = data_get($seo ?? [], 'title', config('app.name', 'Llantas para Minicargadores'));
         $seoDescription = data_get($seo ?? [], 'description', '');

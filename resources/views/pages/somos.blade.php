@@ -331,6 +331,7 @@ id="trelleborg">
                         window.hbspt.forms.create({
                             region: 'na1',
                             portalId: '7547674',
+                            onFormSubmitted: window.RgxMinicargadoresHubspotLead.createCallback('f8177bc5-6a7b-4364-92a4-1731bef2ecdd'),
                             formId: 'f8177bc5-6a7b-4364-92a4-1731bef2ecdd',
                             target: '#hs-form-contacto-ruguex'
                         });
