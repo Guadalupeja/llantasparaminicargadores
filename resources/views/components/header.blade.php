@@ -75,6 +75,9 @@
                         alt="Llantas para minicargadores Ruguex"
                         class="h-auto w-[150px] max-w-full sm:w-[170px] lg:w-[190px]"
                     >
+                    <span style="display:block;margin-top:6px;color:#fff;font-size:13px;line-height:1.4;overflow-wrap:anywhere;">
+                        RUGUEX &middot; Llantasparaminicargadores
+                    </span>
                 </a>
 
                 {{-- Menú escritorio mejor distribuido --}}
